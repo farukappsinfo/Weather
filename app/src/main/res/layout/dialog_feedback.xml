@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/white"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <ImageView
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="-50dp"
+        android:background="@drawable/glass_card"
+        android:backgroundTint="@android:color/white"
+        android:padding="12dp"
+        android:src="@drawable/ic_launcher_foreground"
+        android:tint="#FF5252" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Rate SkyCast"
+        android:textColor="@android:color/black"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:orientation="horizontal">
+
+        <TextView android:layout_width="40dp" android:layout_height="40dp" android:text="😢" android:textSize="30sp" android:gravity="center" android:layout_marginHorizontal="4dp"/>
+        <TextView android:layout_width="40dp" android:layout_height="40dp" android:text="😟" android:textSize="30sp" android:gravity="center" android:layout_marginHorizontal="4dp"/>
+        <TextView android:layout_width="40dp" android:layout_height="40dp" android:text="😐" android:textSize="30sp" android:gravity="center" android:layout_marginHorizontal="4dp"/>
+        <TextView android:layout_width="40dp" android:layout_height="40dp" android:text="😊" android:textSize="30sp" android:gravity="center" android:layout_marginHorizontal="4dp"/>
+        <TextView android:layout_width="40dp" android:layout_height="40dp" android:text="😃" android:textSize="30sp" android:gravity="center" android:layout_marginHorizontal="4dp"/>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="How do you feel about SkyCast?"
+        android:textColor="@android:color/black"
+        android:textSize="14sp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="24dp"
+        android:background="#EEEEEE" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/btnLater"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Later"
+            android:textColor="@android:color/black"
+            android:textSize="16sp"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="match_parent"
+            android:background="#EEEEEE" />
+
+        <TextView
+            android:id="@+id/btnRateNow"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Rate now"
+            android:textColor="@android:color/black"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"/>
+    </LinearLayout>
+
+</LinearLayout>
